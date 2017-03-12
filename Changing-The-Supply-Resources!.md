@@ -31,12 +31,12 @@ For that we add a new Resource than can be stored inside the Part
 
 at line 51 it says:
 
-`RESOURCE`
-`{`
-`name = MonoPropellant`
-`amount = 250`
-`maxAmount = 750`
-`}`
+`RESOURCE
+{
+name = MonoPropellant
+amount = 250
+maxAmount = 750
+}`
 
 we just copy that and chane the "name" to Ore and the maxAmount to the Amount we want to get Per Supply (Also the Amount that can be Stored)
 
