@@ -6,17 +6,17 @@ First Navigate to ...\Kerbal Space Program\GameData\DavonSupplyMod\Parts\DavonSt
 
 Now Navigate to line 59:
 
-`MODULE`
-`{`
-`name = DavonRestrictedResourceSupplyModule`
-`MaxDeviationValue = 5`
-`DeliveryAmountFactor = 1`
-`SupplyActivationFactor = 3`
-`ManagedResources = LiquidFuel, Oxidizer, MonoPropellant`
-`BaseDeliveryTime = 99999`
-`DeliveryTimeList = Kerbin, 2, Mun, 6, Minmus, 11`
-`CostPerTon = Kerbin, 2935, Mun, 8870, Minmus, `
-`}`
+`MODULE
+{
+name = DavonRestrictedResourceSupplyModule
+MaxDeviationValue = 5
+DeliveryAmountFactor = 1
+SupplyActivationFactor = 3
+ManagedResources = LiquidFuel, Oxidizer, MonoPropellant
+BaseDeliveryTime = 99999
+DeliveryTimeList = Kerbin, 2, Mun, 6, Minmus, 11
+CostPerTon = Kerbin, 2935, Mun, 8870, Minmus, 
+}`
 
 Now add Behind
 
